@@ -3,7 +3,7 @@
 🚀 Cloud & AI Architect | AI Tech Lead  
 🏆 Microsoft MVP (Microsoft 365 Development & Copilot Extensibility)  
 🎓 Microsoft Certified Trainer (MCT)  
-📍 Switzerland | Working at [Sword Group](https://www.sword-group.com)
+📍 Switzerland | Working at [BS-Team](https://www.bs-team.ch)
 
 ---
 
